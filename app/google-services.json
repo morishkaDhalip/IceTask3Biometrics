@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "640430882772",
+    "project_id": "biometricicetask3",
+    "storage_bucket": "biometricicetask3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:640430882772:android:603131ebb908585c27e041",
+        "android_client_info": {
+          "package_name": "com.fake.biometricsicetask3"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "640430882772-mtfu0cb1dn1c4dh3q2hdupirejbvirr8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDR5RZozpntOrEzSUACdolw3oDfqnpXTNE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "640430882772-mtfu0cb1dn1c4dh3q2hdupirejbvirr8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:640430882772:android:c66b3b7f6a9c9fcd27e041",
+        "android_client_info": {
+          "package_name": "com.fake.myapplication2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "640430882772-mtfu0cb1dn1c4dh3q2hdupirejbvirr8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDR5RZozpntOrEzSUACdolw3oDfqnpXTNE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "640430882772-mtfu0cb1dn1c4dh3q2hdupirejbvirr8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
